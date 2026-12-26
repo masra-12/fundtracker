@@ -1,3 +1,4 @@
+<img width="2912" height="2105" alt="ERD COCEPTUAL DIAGRAM-ERD drawio" src="https://github.com/user-attachments/assets/4a6d42ce-b576-4b4e-97b2-5ddb139302f2" />
 # Student Organization Fund Tracker
 
 A web app for a student organization to collect fees, track fund balances, handle fund requests and receipts, and let students check their payment status by QR code.
